@@ -97,4 +97,4 @@ Configuration files will be placed here.
 - [X] The main README is done
 - [X] Everything opens without signing in
 - [X] No private information
-- [ ] I submitted the link before the deadline
+- [X] I submitted the link before the deadline
