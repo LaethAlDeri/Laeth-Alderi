@@ -88,13 +88,13 @@ Configuration files will be placed here.
 ![tree output](screenshots/tree-output.png)
 
 ## Checklist
-- [ ] The tree shows all folders and files
-- [ ] README.md is correct
-- [ ] setup_notes.txt is correct
-- [ ] workspace_structure.txt has the same tree
-- [ ] The screenshot shows the command and output
-- [ ] My repository is public and week-01 has all files
-- [ ] The main README is done
-- [ ] Everything opens without signing in
-- [ ] No private information
+- [X] The tree shows all folders and files
+- [X] README.md is correct
+- [X] setup_notes.txt is correct
+- [X] workspace_structure.txt has the same tree
+- [X] The screenshot shows the command and output
+- [X] My repository is public and week-01 has all files
+- [X] The main README is done
+- [X] Everything opens without signing in
+- [X] No private information
 - [ ] I submitted the link before the deadline
